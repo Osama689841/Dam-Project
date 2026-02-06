@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   return (
-    <header className="fixed top-0 w-full z-50 shadow-sm">
+    <header className="top-0 w-full z-50 shadow-sm">
       <div className="bg-gray-100 py-2 px-6 lg:px-20 flex justify-between items-center text-[12px] md:text-sm text-gray-600 border-b border-gray-200">
         <div className="flex gap-4 md:gap-6">
           <span className="flex items-center gap-1">
